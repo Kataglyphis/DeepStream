@@ -68,7 +68,7 @@ typedef struct
   std::vector<NvDsRoiMeta> roi_vector;
 } GstNvDsPreProcessFrame;
 
-typedef struct
+typedef struct GstNvDsPreProcessGroup
 {
   /** vector of src_ids */
   std::vector<gint> src_ids;

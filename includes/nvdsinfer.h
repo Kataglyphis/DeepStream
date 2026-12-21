@@ -297,7 +297,7 @@ typedef enum
 /**
  * Holds full dimensions (including batch size) for a layer.
  */
-typedef struct
+typedef struct NvDsInferBatchDims
 {
     int batchSize = 0;
     NvDsInferDims dims = {0};

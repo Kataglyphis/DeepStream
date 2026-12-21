@@ -73,7 +73,7 @@ inline bool file_accessible(const std::string &path)
 /**
  * Custom parameters for normalization and mean subtractions
  */
-typedef struct
+typedef struct CustomMeanSubandNormParams
 {
   /** Holds the pathname of the labels file containing strings for the class
 	 * labels. The labels file is optional. The file format is described in the

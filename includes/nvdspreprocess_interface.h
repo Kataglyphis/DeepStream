@@ -118,7 +118,7 @@ typedef enum
  * api for scaling and converting the ROIs to the network resolutions
  * to be used by custom lib.
  */
-typedef struct
+typedef struct CustomTransformParams
 {
   /** transform config params for nvbufsurftransform api*/
   NvBufSurfTransformConfigParams transform_config_params;
@@ -131,7 +131,7 @@ typedef struct
 /**
  * Holds model parameters for tensor preparation
  */
-typedef struct
+typedef struct NvDsPreProcessTensorParams
 {
   /** network order at which model will work */
   NvDsPreProcessNetworkInputOrder network_input_order;
@@ -223,7 +223,7 @@ public:
 /**
  * A preprocess unit for processing which can be Frame/ROI.
  */
-typedef struct
+typedef struct NvDsPreProcessUnit
 {
   /** NvDsObjectParams belonging to the object to be classified. */
   NvDsObjectMeta *obj_meta = nullptr;
@@ -249,7 +249,7 @@ typedef struct
 /**
  * Holds information about the batch of frames to be inferred.
  */
-typedef struct
+typedef struct NvDsPreProcessBatch
 {
   /** Vector of units in the batch. Can be for Frame/ROI/Crop */
   std::vector<NvDsPreProcessUnit> units;
