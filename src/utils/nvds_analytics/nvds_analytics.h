@@ -17,6 +17,7 @@
 
 #ifndef _NVDS_ANALYTICS_H_
 #define _NVDS_ANALYTICS_H_
+#include <cstdint>
 #include <iostream>
 #include <vector>
 #include <memory>

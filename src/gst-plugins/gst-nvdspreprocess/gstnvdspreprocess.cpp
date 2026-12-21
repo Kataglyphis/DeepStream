@@ -21,6 +21,7 @@
 #include <iostream>
 #include <ostream>
 #include <fstream>
+#include <algorithm>
 #include <functional>
 
 #include "gstnvdspreprocess.h"

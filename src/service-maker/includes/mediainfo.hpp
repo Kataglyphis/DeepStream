@@ -24,6 +24,7 @@
 #ifndef NVIDIA_DEEPSTREAM_MEDIAINFO
 #define NVIDIA_DEEPSTREAM_MEDIAINFO
 
+#include <cstdint>
 #include <string>
 #include <memory>
 #include <vector>
