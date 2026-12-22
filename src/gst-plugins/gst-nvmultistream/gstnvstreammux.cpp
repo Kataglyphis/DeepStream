@@ -802,8 +802,8 @@ gst_nvstreammux_chain (GstPad * pad, GstObject * parent, GstBuffer * buffer)
     GstMapInfo in_info = GST_MAP_INFO_INIT;
     NvBufSurface *in_surf;
     gst_buffer_map (buffer, &in_info, GST_MAP_READ);
-    gst_buffer_unmap (buffer, &in_info);
     in_surf = (NvBufSurface *) in_info.data;
+    gst_buffer_unmap (buffer, &in_info);
 
     if (in_surf == NULL) {
       g_free(buf_in_TS_ptr);
